@@ -12,16 +12,5 @@ public class FrqmeuiClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
-        demoKey = KeyBindingHelper.registerKeyBinding(new KeyMapping(
-                "key.frqmeui.demo",
-                GLFW.GLFW_KEY_K,
-                KeyMapping.Category.MISC
-        ));
-
-        ClientTickEvents.END_CLIENT_TICK.register(client -> {
-            while (demoKey.consumeClick()) {
-                client.setScreen(new FrqmeUIDemoScreen());
-            }
-        });
     }
 }

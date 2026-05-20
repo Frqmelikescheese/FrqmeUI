@@ -17,6 +17,9 @@ public abstract class GlassyScreen extends Screen {
         super(title);
     }
 
+    public int getScaledWidth() { return this.width; }
+    public int getScaledHeight() { return this.height; }
+
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean doubleClick) {
         if (GlassyOverlayManager.handleMouseClick(event.x(), event.y(), event.button())) {
